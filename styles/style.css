@@ -1,28 +1,46 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+.inter-font{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
 @import "tailwindcss"
 
-*{
+* {
   font-family: Inter;
 }
 
-.tree{
+.tree-title {
   grid-area: tree;
 }
-.category{
+
+.category {
   grid-area: category;
 }
-.card-container{
+
+.card-container {
   grid-area: card;
 }
-.cart-container{
+
+.cart-container {
   grid-area: cart;
 }
 
-.choose-tree-container{
+.choose-tree-container {
   display: grid;
-  gap:15px;
-  grid-template-areas: 
-  " tree tree tree tree tree "
-  "category  card  card  card cart  "
-  
+ 
+  grid-template-areas:
+    "tree  tree tree tree tree"
+    "category  card card card cart"
+
   ;
+   gap: 15px;
 }
+
