@@ -40,24 +40,28 @@
         <h2 class="text-4xl font-bold py-2">Plant a Tree, Grow a Future</h2>
         <p class="py-2">Join our mission to plant 1 million trees and make the Earth greener for future
           generations.</p>
-        
-          <button class="plant-btn bg-[#facc15] rounded-3xl px-3 py-1  font-semibold text-base text-[#15803d] cursor-pointer">Get Involve</button>
-       
-        
+
+        <button
+          class="plant-btn bg-[#facc15] rounded-3xl px-3 py-1  font-semibold text-base text-[#15803d] cursor-pointer">Get
+          Involve</button>
+
+
       </div>
       <div class="banner-right">
-          <img src="./assets/hero-leaf2.png" alt="" >
-        </div>
+        <img src="./assets/hero-leaf2.png" alt="">
+      </div>
 
     </div>
   </div>
-  <section class="choose-tree-container">
-     <div class="tree">
-       <div class="tree-title"><h2 class="text-center">Choose Your Trees</h2></div>
-     </div>
-     <div class="category">
-      <h4>Category</h4>
-      <ul>
+  <section class="choose-tree-container mx-auto w-11/12">
+    <div class="tree">
+      <div class="tree-title">
+        <h2 class="text-center">Choose Your Trees</h2>
+      </div>
+    </div>
+    <div class="category" id="category-Container">
+      <h4>Category</h4> 
+      <!-- <ul>
         <li><a href="">All Trees</a></li>
         <li><a href="">Fruit Tress</a></li>
         <li><a href="">Flowering Tress</a></li>
@@ -69,75 +73,130 @@
         <li><a href="">Bamboo</a></li>
         <li><a href="">Climbers</a></li>
         <li><a href="">Aquatic Plants</a></li>
-      </ul>
+      </ul> -->
 
-     </div>
-     <div class="card-container grid grid-cols-3">
+    </div>
+    <div class="card-container grid grid-cols-3" id="card-container">
       <div class="card p-4 bg-white rounded-lg  max-w-[300px]">
-        <img src="" alt="" style="width: 250px; height:250px;" class="rounded-2xl bg-[#ededed]" >
+       <div class="image" id="img-tree">
+         <img src="" alt="" style="width: 250px; height:250px;" class="rounded-2xl bg-[#ededed]">
+       </div>
+        <div class="fruit-name" id="fruit-name-id">
+          <h5>Mango</h5>
+        </div>
+        <div class="fruit-description" id="fruit-description-id">
+          <p class="text-xs">A fast-growing tropical tree that produces delicious, juicy mangoes during summer.Its dense green</p>
+        </div>
+        <div class="catergory-price flex justify-between">
+          <div class="tree-Name" id="tree-name-id">
+            <h4>Fruit tree</h4>
+          </div>
+         <div class="price" id="price-id"> <h4>$5.00</h4></div>
+        </div>
+        <button class="btn btn-wide bg-[#15803d] rounded-3xl text-white font-medium">Add to cart</button>
+
+      </div>
+      <div class="card p-4 bg-white rounded-lg  max-w-[300px]">
+        <img src="" alt="" style="width: 250px; height:250px;" class="rounded-2xl bg-[#ededed]">
         <h5>Mango</h5>
-        <p class="text-xs">A fast-growing tropical tree that produces delicious, juicy mangoes during summer.Its dense green</p>
+        <p class="text-xs">A fast-growing tropical tree that produces delicious, juicy mangoes during summer.Its dense
+          green</p>
         <div class="catergory-price flex justify-between">
           <h4>Fruit tree</h4>
           <h4>$5.00</h4>
         </div>
-       <button class="btn btn-wide bg-[#15803d] rounded-3xl text-white font-medium">Add to cart</button>
+        <button class="btn btn-wide bg-[#15803d] rounded-3xl text-white font-medium">Add to cart</button>
 
       </div>
-       <div class="card p-4 bg-white rounded-lg  max-w-[300px]">
-        <img src="" alt="" style="width: 250px; height:250px;" class="rounded-2xl bg-[#ededed]" >
+      <div class="card p-4 bg-white rounded-lg  max-w-[300px]">
+        <img src="" alt="" style="width: 250px; height:250px;" class="rounded-2xl bg-[#ededed]">
         <h5>Mango</h5>
-        <p class="text-xs">A fast-growing tropical tree that produces delicious, juicy mangoes during summer.Its dense green</p>
+        <p class="text-xs">A fast-growing tropical tree that produces delicious, juicy mangoes during summer.Its dense
+          green</p>
         <div class="catergory-price flex justify-between">
           <h4>Fruit tree</h4>
           <h4>$5.00</h4>
         </div>
-       <button class="btn btn-wide bg-[#15803d] rounded-3xl text-white font-medium">Add to cart</button>
+        <button class="btn btn-wide bg-[#15803d] rounded-3xl text-white font-medium">Add to cart</button>
 
       </div>
-       <div class="card p-4 bg-white rounded-lg  max-w-[300px]">
-        <img src="" alt="" style="width: 250px; height:250px;" class="rounded-2xl bg-[#ededed]" >
-        <h5>Mango</h5>
-        <p class="text-xs">A fast-growing tropical tree that produces delicious, juicy mangoes during summer.Its dense green</p>
-        <div class="catergory-price flex justify-between">
-          <h4>Fruit tree</h4>
-          <h4>$5.00</h4>
-        </div>
-       <button class="btn btn-wide bg-[#15803d] rounded-3xl text-white font-medium">Add to cart</button>
+    </div>
 
-      </div>
-     </div>
-     
-     <div class="cart-container">
-        <div class="cart">
-          <h4>Your Cart</h4>
-          <ul></ul>
-        </div>
-     </div>
-  </section>
-
-  <section class="campaign-container max-w-[1200] mx-auto text-center">
-    <h3>About the Campaign</h3>
-    <div class="campaign flex justify-center items-center">
-      
-      <div class="campaign-left max-w-[400px]">
-        <img src="./assets/about.png" alt="">
-      </div>
-      <div class="campaign-right max-w-[400px] ">
-          <p class="text-justify">Green Earth is a global tree plantation initiative dedicated to fighting climate change. Since our start, we’ve planted over 500,000 trees worldwide. By joining our campaign, you help restore forests, create habitats for wildlife, and combat global warming.</p>
-          <ul>
-            <li>Restoration of natural habitats</li>
-            <li>Improvement of air quality</li>
-            <li>Support for local communities</li>
-          </ul>
+    <div class="cart-container">
+      <div class="cart">
+        <h4>Your Cart</h4>
+        <ul></ul>
       </div>
     </div>
   </section>
 
+  <section class="campaign-container max-w-[1200] mx-auto text-center my-4  pt-4">
+    <h3 class="p-8 font-semibold text-3xl">About the Campaign</h3>
+    <div class="campaign flex justify-center items-center">
+
+      <div class="campaign-left max-w-[400px]">
+        <img src="./assets/about.png" alt="">
+      </div>
+      <div class="campaign-right max-w-[400px] mx-6 pt-4 ">
+        <div>
+          <p class="text-justify">Green Earth is a global tree plantation initiative dedicated to fighting climate
+            change. Since our start, we’ve planted over 500,000 trees worldwide. By joining our campaign, you help
+            restore forests, create habitats for wildlife, and combat global warming.</p>
+        </div>
+        <div>
+          <ol class="text-justify mt-4 list-disc list-inside">
+            <li>Restoration of natural habitats</li>
+            <li>Improvement of air quality</li>
+            <li>Support for local communities</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="impact-container bg-[#CFF0DC]">
+    <div class="imapct-title p-8 font-semibold text-3xl text-center">
+      <h2>Our Impact</h2>
+    </div>
+    <div class="impact flex justify-between mx-auto max-w-[1200px] text-center pb-12">
+      <div class="trees bg-white rounded-3xl shadow-2xl py-6 px-10 m-2 w-full">
+        <h1 class="count font-bold text-4xl text-[#15803d]">500K+</h1>
+        <p class="text-gray-400">Trees Planted</p>
+      </div>
+      <div class="community  bg-white rounded-3xl shadow-2xl py-6 px-10 m-2 w-full">
+        <h1 class="count font-bold text-4xl text-[#15803d]">120+</h1>
+        <p class="text-gray-400">Communities Involved</p>
+      </div>
+      <div class="country  bg-white rounded-3xl shadow-2xl py-6 px-10 m-2 w-full ">
+        <h1 class="count font-bold text-4xl text-[#15803d]">30++</h1>
+        <p class="text-gray-400">Countries Reached</p>
+      </div>
+    </div>
+  </section>
+  <section class="plant-tree-container bg-[#15803d]">
+     <h2 class="text-center text-white font-semibold text-2xl">Plant A Tree Today</h2>
+        <div class="planting-tree-form max-w-[300px] mx-auto">
+            <form >
+              <input type="text" placeholder=" Your Name" class="w-full rounded-sm border-0 p-1 bg-white m-2">
+
+              <input type="email" name="" id="" placeholder="Your Email Address" class="w-full rounded-sm border-0 p-1 bg-white m-2">
+                <select id="things" name="things " 
+                  class="block w-full  rounded-sm border-0 p-1 bg-white m-2"">
+                  <option value="">Number of Trees</option>
+                  <option value="one">Item One</option>
+                  <option value="two">Item Two</option>
+                  <option value="three">Item Three</option>
+               </select>
+
+               <button type="submit" class="bg-[#facc15] text-[#15803d] w-full rounded-2xl border-0 p-1 m-2">Donate Now</button>
+            </form>
+        </div>
+  </section>
 
 
 
-    <script src=".js/main.js"></script>
+
+
+  <script src="./js/main.js"></script>
 </body>
 
 </html>

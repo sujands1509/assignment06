@@ -35,10 +35,9 @@
 
 .choose-tree-container {
   display: grid;
- 
   grid-template-areas:
-    "tree  tree tree tree tree"
-    "category  card card card cart"
+    "tree  tree  tree"
+    "category  card cart"
 
   ;
    gap: 15px;
