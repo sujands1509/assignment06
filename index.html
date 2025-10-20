@@ -32,12 +32,12 @@
   </header>
 
   <div class="banner-container bg-[#cff0dc]">
-    <div class="banner flex justify-center max-w-[1400px] mx-auto items-center">
+    <div class="banner flex justify-center w-11/12 mx-auto items-center">
       <div class="banner-left ">
         <img src="./assets/hero-leaf1.png" alt="">
       </div>
       <div class="banner-title  text-center">
-        <h2 class="text-4xl font-bold py-2">Plant a Tree, Grow a Future</h2>
+        <h2 class="text-2xl font-bold py-2 md:text-3xl lg:text-4xl">Plant a Tree, Grow a Future</h2>
         <p class="py-2">Join our mission to plant 1 million trees and make the Earth greener for future
           generations.</p>
 
@@ -53,86 +53,63 @@
 
     </div>
   </div>
-  <section class="choose-tree-container mx-auto w-11/12">
+  <section class="choose-tree-container mx-auto w-11/12 ">
     <div class="tree">
       <div class="tree-title">
-        <h2 class="text-center">Choose Your Trees</h2>
+        <h2 class="text-center font-semibold text-3xl">Choose Your Trees</h2>
       </div>
     </div>
-    <div class="category" id="category-Container">
-      <h4>Category</h4> 
-      <!-- <ul>
-        <li><a href="">All Trees</a></li>
-        <li><a href="">Fruit Tress</a></li>
-        <li><a href="">Flowering Tress</a></li>
-        <li><a href="">Shade Trees</a></li>
-        <li><a href="">Medicinal Trees</a></li>
-        <li><a href="">Timber Trees</a></li>
-        <li><a href="">Evergreen Tress</a></li>
-        <li><a href="">Ornamental Plants</a></li>
-        <li><a href="">Bamboo</a></li>
-        <li><a href="">Climbers</a></li>
-        <li><a href="">Aquatic Plants</a></li>
-      </ul> -->
+    <!-- <div class="flex justify-between w-11/12 mx-auto md:flex-row lg:flex-row flex-col grid grid-cols-12"> -->
+    <div class="w-full mx-auto grid grid-cols-12">
+       
+     <div class="col-span-12 md:col-span-2 ">
+      <h4 class="font-medium text-2xl text-center">Category</h4>
+       <div class="category" id="category-Container">
+    
 
     </div>
-    <div class="card-container grid grid-cols-3" id="card-container">
-      <div class="card p-4 bg-white rounded-lg  max-w-[300px]">
-       <div class="image" id="img-tree">
-         <img src="" alt="" style="width: 250px; height:250px;" class="rounded-2xl bg-[#ededed]">
-       </div>
-        <div class="fruit-name" id="fruit-name-id">
-          <h5>Mango</h5>
-        </div>
-        <div class="fruit-description" id="fruit-description-id">
-          <p class="text-xs">A fast-growing tropical tree that produces delicious, juicy mangoes during summer.Its dense green</p>
-        </div>
-        <div class="catergory-price flex justify-between">
-          <div class="tree-Name" id="tree-name-id">
-            <h4>Fruit tree</h4>
-          </div>
-         <div class="price" id="price-id"> <h4>$5.00</h4></div>
-        </div>
-        <button class="btn btn-wide bg-[#15803d] rounded-3xl text-white font-medium">Add to cart</button>
+     </div>
 
-      </div>
-      <div class="card p-4 bg-white rounded-lg  max-w-[300px]">
-        <img src="" alt="" style="width: 250px; height:250px;" class="rounded-2xl bg-[#ededed]">
-        <h5>Mango</h5>
-        <p class="text-xs">A fast-growing tropical tree that produces delicious, juicy mangoes during summer.Its dense
-          green</p>
-        <div class="catergory-price flex justify-between">
-          <h4>Fruit tree</h4>
-          <h4>$5.00</h4>
+     <div class="col-span-12 md:col-span-8">
+       <div id="loading-spinner" class="min-h-[350px] flex flex-col justify-center items-center  bg-white hidden">
+          <span class="loading loading-dots loading-xl"></span>
         </div>
-        <button class="btn btn-wide bg-[#15803d] rounded-3xl text-white font-medium">Add to cart</button>
-
-      </div>
-      <div class="card p-4 bg-white rounded-lg  max-w-[300px]">
-        <img src="" alt="" style="width: 250px; height:250px;" class="rounded-2xl bg-[#ededed]">
-        <h5>Mango</h5>
-        <p class="text-xs">A fast-growing tropical tree that produces delicious, juicy mangoes during summer.Its dense
-          green</p>
-        <div class="catergory-price flex justify-between">
-          <h4>Fruit tree</h4>
-          <h4>$5.00</h4>
-        </div>
-        <button class="btn btn-wide bg-[#15803d] rounded-3xl text-white font-medium">Add to cart</button>
-
-      </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4
+    
+    " id="card-container">
+      
+    </div>
     </div>
 
-    <div class="cart-container">
-      <div class="cart">
-        <h4>Your Cart</h4>
-        <ul></ul>
-      </div>
+    <div  class="col-span-12 md:col-span-2 ">  
+
+
+         <section
+        class="lg:col-span-3 p-3 bg-white border-[#15803d] border-2 rounded-xl" >
+        <h1 class="text-xl font-bold text-center rounded-2xl">Cart</h1>
+        <div class="divider"></div>
+        <div class="grid grid-cols-1 gap-5" id="cart-container">
+          <!-- sample cart  -->
+        </div>
+
+        <div class="bg-[#15803d] mt-10">
+          <h2 class="p-3 text-white font-bold">
+            Total $ <span id="cart-total">0</span>BDT
+          </h2>
+        </div>
+      </section>
+
+
+
+             
+    
     </div>
+   
   </section>
 
-  <section class="campaign-container max-w-[1200] mx-auto text-center my-4  pt-4">
+  <section class="campaign-container w-11/12  mx-auto text-center my-4  pt-4">
     <h3 class="p-8 font-semibold text-3xl">About the Campaign</h3>
-    <div class="campaign flex justify-center items-center">
+    <div class="campaign flex md:flex-row flex-col justify-center items-center">
 
       <div class="campaign-left max-w-[400px]">
         <img src="./assets/about.png" alt="">
@@ -153,20 +130,20 @@
       </div>
     </div>
   </section>
-  <section class="impact-container bg-[#CFF0DC]">
+  <section class="impact-container bg-[#CFF0DC] w-full mx-auto">
     <div class="imapct-title p-8 font-semibold text-3xl text-center">
       <h2>Our Impact</h2>
     </div>
-    <div class="impact flex justify-between mx-auto max-w-[1200px] text-center pb-12">
-      <div class="trees bg-white rounded-3xl shadow-2xl py-6 px-10 m-2 w-full">
+    <div class="impact flex md:flex-row flex-col col-gap-4 gap-4 justify-between mx-auto  text-center pb-12 w-11/12">
+      <div class="trees bg-white rounded-3xl shadow-2xl py-6 px-10 m-2 w-full mx-auto">
         <h1 class="count font-bold text-4xl text-[#15803d]">500K+</h1>
         <p class="text-gray-400">Trees Planted</p>
       </div>
-      <div class="community  bg-white rounded-3xl shadow-2xl py-6 px-10 m-2 w-full">
+      <div class="community  bg-white rounded-3xl shadow-2xl py-6 px-10 m-2  w-full mx-auto">
         <h1 class="count font-bold text-4xl text-[#15803d]">120+</h1>
         <p class="text-gray-400">Communities Involved</p>
       </div>
-      <div class="country  bg-white rounded-3xl shadow-2xl py-6 px-10 m-2 w-full ">
+      <div class="country  bg-white rounded-3xl shadow-2xl py-6 px-10 m-2 w-full mx-auto">
         <h1 class="count font-bold text-4xl text-[#15803d]">30++</h1>
         <p class="text-gray-400">Countries Reached</p>
       </div>
@@ -192,6 +169,21 @@
         </div>
   </section>
 
+
+  <!-- You can open the modal using ID.showModal() method -->
+<!-- <button class="btn" onclick="my_modal_3.showModal()">open modal</button> -->
+<dialog id="my_modal_3" class="modal">
+  <div class="modal-box  w-10/12 max-w-sm">
+    <form method="dialog">
+      <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2">✕</button>
+    </form>
+    <div id="plant-dtails" class="bg-amber-100 p-5 shadow-sm " >
+
+     
+
+    </div>
+  </div>
+</dialog>
 
 
 

@@ -1,5 +1,8 @@
 
-
+.active{
+  background-color: #15803d;
+  color: aliceblue;
+}
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 
@@ -15,31 +18,5 @@
 
 * {
   font-family: Inter;
-}
-
-.tree-title {
-  grid-area: tree;
-}
-
-.category {
-  grid-area: category;
-}
-
-.card-container {
-  grid-area: card;
-}
-
-.cart-container {
-  grid-area: cart;
-}
-
-.choose-tree-container {
-  display: grid;
-  grid-template-areas:
-    "tree  tree  tree"
-    "category  card cart"
-
-  ;
-   gap: 15px;
 }
 
